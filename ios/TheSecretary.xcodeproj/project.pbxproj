@@ -11,6 +11,13 @@
 		13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB51A68108700A75B9A /* Images.xcassets */; };
 		761780ED2CA45674006654EE /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 761780EC2CA45674006654EE /* AppDelegate.swift */; };
 		81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */; };
+		A10001012CA50000006654EE /* AudioCaptureModule.m in Sources */ = {isa = PBXBuildFile; fileRef = A10002012CA50000006654EE /* AudioCaptureModule.m */; };
+		A10001022CA50000006654EE /* AudioCaptureModule.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10002022CA50000006654EE /* AudioCaptureModule.swift */; };
+		A10001032CA50000006654EE /* AudioSessionManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10002032CA50000006654EE /* AudioSessionManager.swift */; };
+		A10001042CA50000006654EE /* AudioPipeline.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10002042CA50000006654EE /* AudioPipeline.swift */; };
+		A10001052CA50000006654EE /* VadEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10002052CA50000006654EE /* VadEngine.swift */; };
+		A10001062CA50000006654EE /* TranscriptionEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10002062CA50000006654EE /* TranscriptionEngine.swift */; };
+		A10001072CA50000006654EE /* DiarizationEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10002072CA50000006654EE /* DiarizationEngine.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -23,6 +30,14 @@
 		5DCACB8F33CDC322A6C60F78 /* libPods-TheSecretary.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-TheSecretary.a"; sourceTree = BUILT_PRODUCTS_DIR; };
 		761780EC2CA45674006654EE /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AppDelegate.swift; path = TheSecretary/AppDelegate.swift; sourceTree = "<group>"; };
 		81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.storyboard; name = LaunchScreen.storyboard; path = TheSecretary/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		A10002012CA50000006654EE /* AudioCaptureModule.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AudioCaptureModule.m; sourceTree = "<group>"; };
+		A10002022CA50000006654EE /* AudioCaptureModule.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioCaptureModule.swift; sourceTree = "<group>"; };
+		A10002032CA50000006654EE /* AudioSessionManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioSessionManager.swift; sourceTree = "<group>"; };
+		A10002042CA50000006654EE /* AudioPipeline.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioPipeline.swift; sourceTree = "<group>"; };
+		A10002052CA50000006654EE /* VadEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VadEngine.swift; sourceTree = "<group>"; };
+		A10002062CA50000006654EE /* TranscriptionEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TranscriptionEngine.swift; sourceTree = "<group>"; };
+		A10002072CA50000006654EE /* DiarizationEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiarizationEngine.swift; sourceTree = "<group>"; };
+		A10002082CA50000006654EE /* TheSecretary-Bridging-Header.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = "TheSecretary-Bridging-Header.h"; path = "TheSecretary/TheSecretary-Bridging-Header.h"; sourceTree = "<group>"; };
 		ED297162215061F000B7C4FE /* JavaScriptCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = JavaScriptCore.framework; path = System/Library/Frameworks/JavaScriptCore.framework; sourceTree = SDKROOT; };
 /* End PBXFileReference section */
 
@@ -38,11 +53,27 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		A10003012CA50000006654EE /* Audio */ = {
+			isa = PBXGroup;
+			children = (
+				A10002012CA50000006654EE /* AudioCaptureModule.m */,
+				A10002022CA50000006654EE /* AudioCaptureModule.swift */,
+				A10002032CA50000006654EE /* AudioSessionManager.swift */,
+				A10002042CA50000006654EE /* AudioPipeline.swift */,
+				A10002052CA50000006654EE /* VadEngine.swift */,
+				A10002062CA50000006654EE /* TranscriptionEngine.swift */,
+				A10002072CA50000006654EE /* DiarizationEngine.swift */,
+			);
+			path = TheSecretary/Audio;
+			sourceTree = "<group>";
+		};
 		13B07FAE1A68108700A75B9A /* TheSecretary */ = {
 			isa = PBXGroup;
 			children = (
+				A10003012CA50000006654EE /* Audio */,
 				13B07FB51A68108700A75B9A /* Images.xcassets */,
 				761780EC2CA45674006654EE /* AppDelegate.swift */,
+				A10002082CA50000006654EE /* TheSecretary-Bridging-Header.h */,
 				13B07FB61A68108700A75B9A /* Info.plist */,
 				81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */,
 				13B07FB81A68108700A75B9A /* PrivacyInfo.xcprivacy */,
@@ -245,6 +276,13 @@
 			buildActionMask = 2147483647;
 			files = (
 				761780ED2CA45674006654EE /* AppDelegate.swift in Sources */,
+				A10001012CA50000006654EE /* AudioCaptureModule.m in Sources */,
+				A10001022CA50000006654EE /* AudioCaptureModule.swift in Sources */,
+				A10001032CA50000006654EE /* AudioSessionManager.swift in Sources */,
+				A10001042CA50000006654EE /* AudioPipeline.swift in Sources */,
+				A10001052CA50000006654EE /* VadEngine.swift in Sources */,
+				A10001062CA50000006654EE /* TranscriptionEngine.swift in Sources */,
+				A10001072CA50000006654EE /* DiarizationEngine.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -274,6 +312,7 @@
 				PRODUCT_BUNDLE_IDENTIFIER = "org.reactjs.native.example.$(PRODUCT_NAME:rfc1034identifier)";
 				PRODUCT_NAME = TheSecretary;
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_OBJC_BRIDGING_HEADER = "TheSecretary/TheSecretary-Bridging-Header.h";
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
@@ -303,6 +342,7 @@
 				PRODUCT_BUNDLE_IDENTIFIER = "org.reactjs.native.example.$(PRODUCT_NAME:rfc1034identifier)";
 				PRODUCT_NAME = TheSecretary;
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_OBJC_BRIDGING_HEADER = "TheSecretary/TheSecretary-Bridging-Header.h";
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 				VERSIONING_SYSTEM = "apple-generic";
